@@ -1,33 +1,22 @@
 {
-  "name": "htmluikit",
-  "version": "0.0.1",
-  "description": "Accessible UI components built on native HTML and CSS. No framework, no dependencies, works in every modern browser.",
-  "keywords": [
-    "html",
-    "css",
-    "accessibility",
-    "wcag",
-    "web-standards",
-    "no-framework",
-    "popover",
-    "dialog",
-    "design-tokens",
-    "ui-components"
-  ],
-  "homepage": "https://github.com/codebysandeep/htmluikit#readme",
-  "bugs": {
-    "url": "https://github.com/codebysandeep/htmluikit/issues"
-  },
+  "name": "htmluikit-monorepo",
+  "private": true,
+  "type": "module",
+  "description": "Workspace root for HTML UI Kit. Published packages live in packages/.",
+  "license": "MIT",
+  "author": "Sandeep Upadhyay (https://sandeepupadhyay.com)",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/codebysandeep/htmluikit.git"
   },
-  "license": "MIT",
-  "author": "Sandeep Upadhyay (https://sandeepupadhyay.com)",
-  "style": "disclosure.css",
-  "files": [
-    "disclosure.css",
-    "README.md",
-    "LICENSE"
-  ]
+  "packageManager": "pnpm@12.30.1",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "scripts": {
+    "lint": "biome ci .",
+    "format": "biome check --write .",
+    "test": "playwright test",
+    "changeset": "changeset"
+  }
 }

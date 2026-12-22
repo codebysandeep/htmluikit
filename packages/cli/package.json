@@ -1,0 +1,11 @@
+{
+  "name": "htmluikit",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Copy accessible native HTML and CSS components into your project.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.14"
+  }
+}

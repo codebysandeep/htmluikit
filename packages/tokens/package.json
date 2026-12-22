@@ -1,0 +1,8 @@
+{
+  "name": "@htmluikit/tokens",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DTCG design tokens for HTML UI Kit, built to CSS custom properties.",
+  "license": "MIT"
+}

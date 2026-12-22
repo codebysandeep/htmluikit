@@ -1,0 +1,8 @@
+{
+  "name": "@htmluikit/components",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Accessible UI components built on native HTML and CSS.",
+  "license": "MIT"
+}
