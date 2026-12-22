@@ -1,0 +1,35 @@
+name: Component RFC
+description: Propose a new component.
+labels: [rfc]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Component name
+    validations:
+      required: true
+  - type: textarea
+    id: features
+    attributes:
+      label: Native features used
+      description: HTML elements, CSS features and APIs, with their web-features IDs.
+    validations:
+      required: true
+  - type: textarea
+    id: support
+    attributes:
+      label: Browser support and fallback
+      description: Baseline status of each feature, and the fallback for the last 2 major versions if it is not Widely available.
+    validations:
+      required: true
+  - type: textarea
+    id: aria
+    attributes:
+      label: Accessibility pattern
+      description: Link to the WAI-ARIA Authoring Practices pattern and the keyboard behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: replaces
+    attributes:
+      label: Libraries it replaces
