@@ -1,0 +1,33 @@
+{
+  "name": "htmluikit",
+  "version": "0.0.1",
+  "description": "Accessible UI components built on native HTML and CSS. No framework, no dependencies, works in every modern browser.",
+  "keywords": [
+    "html",
+    "css",
+    "accessibility",
+    "wcag",
+    "web-standards",
+    "no-framework",
+    "popover",
+    "dialog",
+    "design-tokens",
+    "ui-components"
+  ],
+  "homepage": "https://github.com/codebysandeep/htmluikit#readme",
+  "bugs": {
+    "url": "https://github.com/codebysandeep/htmluikit/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codebysandeep/htmluikit.git"
+  },
+  "license": "MIT",
+  "author": "Sandeep Upadhyay (https://sandeepupadhyay.com)",
+  "style": "disclosure.css",
+  "files": [
+    "disclosure.css",
+    "README.md",
+    "LICENSE"
+  ]
+}
