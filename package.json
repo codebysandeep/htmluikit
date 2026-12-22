@@ -18,5 +18,8 @@
     "format": "biome check --write .",
     "test": "playwright test",
     "changeset": "changeset"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11"
   }
 }

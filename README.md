@@ -43,11 +43,11 @@ A CLI that copies components into your project (`npx htmluikit add <component>`)
 
 ## Roadmap
 
-| Version | Components |
-| --- | --- |
-| 0.1 | Tooltip, Dropdown menu, Modal dialog, Side drawer, Accordion, Disclosure, Toast, Styled select |
-| 0.2 | Page transition, Scroll progress bar, Auto-growing textarea, Snap carousel |
-| Later | More components as browser support allows |
+| Version | Components                                                                                     |
+| ------- | ---------------------------------------------------------------------------------------------- |
+| 0.1     | Tooltip, Dropdown menu, Modal dialog, Side drawer, Accordion, Disclosure, Toast, Styled select |
+| 0.2     | Page transition, Scroll progress bar, Auto-growing textarea, Snap carousel                     |
+| Later   | More components as browser support allows                                                      |
 
 ## Contributing
 
