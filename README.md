@@ -4,6 +4,8 @@ Modern UI from native HTML and CSS. No framework.
 
 [![npm](https://img.shields.io/npm/v/htmluikit)](https://www.npmjs.com/package/htmluikit)
 [![license](https://img.shields.io/npm/l/htmluikit)](LICENSE)
+[![CI](https://github.com/codebysandeep/htmluikit/actions/workflows/ci.yml/badge.svg)](https://github.com/codebysandeep/htmluikit/actions/workflows/ci.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/codebysandeep/htmluikit/badge)](https://scorecard.dev/viewer/?uri=github.com/codebysandeep/htmluikit)
 
 > **Early release (0.0.1).** One component is available today (Disclosure). The first full set is planned for mid-2027. See [the roadmap](#roadmap).
 
