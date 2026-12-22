@@ -1,0 +1,39 @@
+/*
+ * HTML UI Kit: Disclosure (early release)
+ * Styles the native <details> and <summary> elements.
+ * Low specificity (:where) inside a cascade layer, so any rule you write wins.
+ * MIT License. https://github.com/codebysandeep/htmluikit
+ */
+@layer htmluikit {
+  :where(details.huk-disclosure) {
+    --huk-border: color-mix(in srgb, currentColor 25%, transparent);
+    --huk-radius: 8px;
+    --huk-space: 0.75rem;
+
+    border: 1px solid var(--huk-border);
+    border-radius: var(--huk-radius);
+    padding: 0 var(--huk-space);
+  }
+
+  :where(details.huk-disclosure > summary) {
+    cursor: pointer;
+    font-weight: 600;
+    padding: var(--huk-space) 0;
+  }
+
+  :where(details.huk-disclosure > summary:focus-visible) {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  :where(details.huk-disclosure[open]) {
+    padding-bottom: var(--huk-space);
+  }
+
+  @media (forced-colors: active) {
+    :where(details.huk-disclosure) {
+      border-color: CanvasText;
+    }
+  }
+}
