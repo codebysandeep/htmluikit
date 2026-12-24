@@ -1,0 +1,64 @@
+{
+  "pairs": [
+    {
+      "foreground": "text",
+      "background": "surface",
+      "min": 7,
+      "rule": "Body text, WCAG 1.4.6 AAA"
+    },
+    {
+      "foreground": "text",
+      "background": "surface-raised",
+      "min": 7,
+      "rule": "Body text, WCAG 1.4.6 AAA"
+    },
+    {
+      "foreground": "text-muted",
+      "background": "surface",
+      "min": 4.5,
+      "rule": "Secondary text, WCAG 1.4.3 AA"
+    },
+    {
+      "foreground": "text-muted",
+      "background": "surface-raised",
+      "min": 4.5,
+      "rule": "Secondary text, WCAG 1.4.3 AA"
+    },
+    {
+      "foreground": "accent",
+      "background": "surface",
+      "min": 4.5,
+      "rule": "Links and accent text, WCAG 1.4.3 AA"
+    },
+    {
+      "foreground": "accent-text",
+      "background": "accent",
+      "min": 4.5,
+      "rule": "Text on accent fill, WCAG 1.4.3 AA"
+    },
+    {
+      "foreground": "danger",
+      "background": "surface",
+      "min": 4.5,
+      "rule": "Error text, WCAG 1.4.3 AA"
+    },
+    {
+      "foreground": "border",
+      "background": "surface",
+      "min": 3,
+      "rule": "Component boundary, WCAG 1.4.11 AA"
+    },
+    {
+      "foreground": "focus-ring",
+      "background": "surface",
+      "min": 3,
+      "rule": "Focus indicator, WCAG 1.4.11 / 2.4.13"
+    },
+    {
+      "foreground": "focus-ring",
+      "background": "surface-raised",
+      "min": 3,
+      "rule": "Focus indicator, WCAG 1.4.11 / 2.4.13"
+    }
+  ]
+}
