@@ -7,6 +7,7 @@ docs/*
 node_modules/
 test-results/
 playwright-report/
+dist/
 
 # Google Drive sync temp folder
 .tmp.driveupload/

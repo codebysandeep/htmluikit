@@ -4,5 +4,11 @@
   "private": true,
   "type": "module",
   "description": "DTCG design tokens for HTML UI Kit, built to CSS custom properties.",
-  "license": "MIT"
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "style-dictionary": "5.8.1"
+  }
 }

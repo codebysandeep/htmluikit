@@ -16,7 +16,8 @@
   "scripts": {
     "lint": "biome ci .",
     "format": "biome check --write .",
-    "test": "pnpm test:unit && pnpm test:e2e",
+    "build": "pnpm -r run build",
+    "test": "pnpm build && pnpm test:unit && pnpm test:e2e",
     "test:unit": "node --test \"tests/unit/*.test.js\"",
     "test:e2e": "playwright test",
     "changeset": "changeset"
