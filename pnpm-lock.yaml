@@ -194,6 +194,9 @@ importers:
       '@playwright/test':
         specifier: 1.66.1
         version: 1.66.1
+      web-features:
+        specifier: 3.51.0
+        version: 3.51.0
 
   apps/site: {}
 
@@ -876,6 +879,9 @@ packages:
 
   util@0.12.5:
     resolution: {integrity: sha512-kZf/K6hEIrWHI6XqOFUiiMa+79wE/D8Q+NCNAWclkyg3b4d2k7s0QGepNjiABc+aR3N1PAyHL7p6UcLY6LmrnA==}
+
+  web-features@3.51.0:
+    resolution: {integrity: sha512-cQ5ukSa2VlHO8aUog12K4oEJhAZwDLSI8yyD+7ig/f6wDDmf8MzbJbpjTga0O22LGuWJ1/EkMkH5Q+8bTdlfrg==}
 
   which-typed-array@1.1.24:
     resolution: {integrity: sha512-wk4Mf4pR5mRP7eYuuTBCIQ9d0ud2Fv2jRLQpfgnRjbOxAFHmjKFValgTpitVKzJJS8ajnYQV2Du1SZ8j6b/EUQ==}
@@ -1607,6 +1613,8 @@ snapshots:
       is-generator-function: 1.1.2
       is-typed-array: 1.1.15
       which-typed-array: 1.1.24
+
+  web-features@3.51.0: {}
 
   which-typed-array@1.1.24:
     dependencies:

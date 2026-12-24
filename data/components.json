@@ -1,0 +1,26 @@
+{
+  "components": [
+    {
+      "name": "disclosure",
+      "title": "Disclosure",
+      "summary": "Show and hide a section of content with the native details and summary elements.",
+      "status": "alpha",
+      "features": [
+        "details",
+        "cascade-layers",
+        "where",
+        "custom-properties",
+        "light-dark",
+        "color-mix",
+        "focus-visible",
+        "forced-colors",
+        "logical-properties"
+      ],
+      "fallback": null,
+      "limits": [
+        "Opening and closing is instant. Animating it needs ::details-content, which is not yet Baseline Widely available.",
+        "Whether find-in-page opens a closed disclosure to show a match depends on the browser."
+      ]
+    }
+  ]
+}
