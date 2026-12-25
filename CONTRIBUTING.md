@@ -13,12 +13,15 @@ pnpm exec playwright install chromium firefox webkit
 
 ## Commands
 
-| Command          | Does                                       |
-| ---------------- | ------------------------------------------ |
-| `pnpm lint`      | Biome lint and format check                |
-| `pnpm format`    | Fix formatting                             |
-| `pnpm test`      | Playwright in Chromium, Firefox and WebKit |
-| `pnpm changeset` | Describe your change for the changelog     |
+| Command              | Does                                                          |
+| -------------------- | ------------------------------------------------------------- |
+| `pnpm lint`          | Biome lint and format check                                   |
+| `pnpm format`        | Fix formatting                                                |
+| `pnpm build`         | Build every package (tokens into `packages/tokens/dist/`)     |
+| `pnpm test`          | Build, then unit tests (Node) and browser tests (Playwright)  |
+| `pnpm test:unit`     | Unit tests only: tokens, contrast, data                       |
+| `pnpm data:baseline` | Regenerate `data/baseline.json` after a `web-features` update |
+| `pnpm changeset`     | Describe your change for the changelog                        |
 
 ## Pull requests
 
