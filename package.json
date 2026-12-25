@@ -20,6 +20,7 @@
     "test": "pnpm build && pnpm test:unit && pnpm test:e2e",
     "test:unit": "node --test \"tests/unit/*.test.js\"",
     "test:e2e": "playwright test",
+    "data:baseline": "node scripts/write-baseline.mjs",
     "changeset": "changeset"
   },
   "devDependencies": {

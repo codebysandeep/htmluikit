@@ -1,0 +1,47 @@
+{
+  "cascade-layers": {
+    "baseline": "high",
+    "lowDate": "2022-03-14",
+    "highDate": "2024-09-14"
+  },
+  "color-mix": {
+    "baseline": "high",
+    "lowDate": "2023-05-09",
+    "highDate": "2025-11-09"
+  },
+  "custom-properties": {
+    "baseline": "high",
+    "lowDate": "2017-04-05",
+    "highDate": "2019-10-05"
+  },
+  "details": {
+    "baseline": "high",
+    "lowDate": "2020-01-15",
+    "highDate": "2022-07-15"
+  },
+  "focus-visible": {
+    "baseline": "high",
+    "lowDate": "2022-03-14",
+    "highDate": "2024-09-14"
+  },
+  "forced-colors": {
+    "baseline": "high",
+    "lowDate": "2022-09-12",
+    "highDate": "2025-03-12"
+  },
+  "light-dark": {
+    "baseline": "high",
+    "lowDate": "2024-05-13",
+    "highDate": "2026-11-13"
+  },
+  "logical-properties": {
+    "baseline": "high",
+    "lowDate": "2021-09-20",
+    "highDate": "2024-03-20"
+  },
+  "where": {
+    "baseline": "high",
+    "lowDate": "2021-01-21",
+    "highDate": "2023-07-21"
+  }
+}
