@@ -1,0 +1,170 @@
+{
+  "component": "disclosure",
+  "standard": "WCAG 2.2",
+  "evaluated": "2026-12-28",
+  "methods": [
+    "axe-core 4.14 in Chromium, Firefox and WebKit, every brand and color scheme, closed and open",
+    "Playwright keyboard tests: Tab, Enter, Space, visible focus ring, target size",
+    "Token contrast check: every brand and mode",
+    "Strict CSP check: default-src 'self'; style-src 'self'; script-src 'self'"
+  ],
+  "criteria": {
+    "1.1.1": {
+      "level": "Not Applicable",
+      "remarks": "The component has no images or non-text content."
+    },
+    "1.2.1": { "level": "Not Applicable", "remarks": "No audio or video." },
+    "1.2.2": { "level": "Not Applicable", "remarks": "No audio or video." },
+    "1.2.3": { "level": "Not Applicable", "remarks": "No audio or video." },
+    "1.2.4": { "level": "Not Applicable", "remarks": "No audio or video." },
+    "1.2.5": { "level": "Not Applicable", "remarks": "No audio or video." },
+    "1.3.1": {
+      "level": "Supports",
+      "remarks": "Native details and summary elements expose the expanded and collapsed relationship."
+    },
+    "1.3.2": {
+      "level": "Supports",
+      "remarks": "The summary comes before its content in the DOM and on screen."
+    },
+    "1.3.3": {
+      "level": "Supports",
+      "remarks": "No instructions rely on shape, size or position."
+    },
+    "1.3.4": { "level": "Supports", "remarks": "No orientation lock." },
+    "1.3.5": {
+      "level": "Not Applicable",
+      "remarks": "The component has no form inputs."
+    },
+    "1.4.1": {
+      "level": "Supports",
+      "remarks": "State is shown by the native disclosure marker and revealed content, not by color."
+    },
+    "1.4.2": { "level": "Not Applicable", "remarks": "No audio." },
+    "1.4.3": {
+      "level": "Supports",
+      "remarks": "Text meets 4.5:1 in every brand and mode; body text meets 7:1."
+    },
+    "1.4.4": {
+      "level": "Supports",
+      "remarks": "By design: sizes use rem and nothing has a fixed height. Manual 200% zoom check is recorded in notes.md before release."
+    },
+    "1.4.5": { "level": "Not Applicable", "remarks": "No images of text." },
+    "1.4.10": {
+      "level": "Supports",
+      "remarks": "By design: no fixed width. Manual 320 CSS pixel check is recorded in notes.md before release."
+    },
+    "1.4.11": {
+      "level": "Supports",
+      "remarks": "Border and focus ring meet 3:1 in every brand and mode."
+    },
+    "1.4.12": {
+      "level": "Supports",
+      "remarks": "By design: no fixed heights, so extra text spacing does not clip content."
+    },
+    "1.4.13": {
+      "level": "Not Applicable",
+      "remarks": "No content appears on hover or focus."
+    },
+    "2.1.1": {
+      "level": "Supports",
+      "remarks": "Tab focuses the summary; Enter and Space open and close it."
+    },
+    "2.1.2": {
+      "level": "Supports",
+      "remarks": "Focus moves in and out with Tab and Shift+Tab."
+    },
+    "2.1.4": {
+      "level": "Not Applicable",
+      "remarks": "No character key shortcuts."
+    },
+    "2.2.1": { "level": "Not Applicable", "remarks": "No time limits." },
+    "2.2.2": {
+      "level": "Not Applicable",
+      "remarks": "No moving, blinking or auto-updating content."
+    },
+    "2.3.1": { "level": "Not Applicable", "remarks": "No flashing content." },
+    "2.4.1": {
+      "level": "Not Applicable",
+      "remarks": "Page-level criterion; the host page provides skip links or landmarks."
+    },
+    "2.4.2": {
+      "level": "Not Applicable",
+      "remarks": "Page-level criterion; the host page provides the title."
+    },
+    "2.4.3": {
+      "level": "Supports",
+      "remarks": "Focus order follows DOM order; content inside follows the summary."
+    },
+    "2.4.4": {
+      "level": "Not Applicable",
+      "remarks": "The component adds no links; links inside the content are the author's."
+    },
+    "2.4.5": { "level": "Not Applicable", "remarks": "Site-level criterion." },
+    "2.4.6": {
+      "level": "Supports",
+      "remarks": "The summary text labels the content. Authors must write a descriptive summary."
+    },
+    "2.4.7": {
+      "level": "Supports",
+      "remarks": "A 2px focus ring appears on keyboard focus; tested in every engine."
+    },
+    "2.4.11": {
+      "level": "Supports",
+      "remarks": "The component does not cover other content. Sticky host-page elements are the author's responsibility."
+    },
+    "2.5.1": {
+      "level": "Supports",
+      "remarks": "A single click or tap toggles it."
+    },
+    "2.5.2": {
+      "level": "Supports",
+      "remarks": "Native activation fires on release."
+    },
+    "2.5.3": {
+      "level": "Supports",
+      "remarks": "The accessible name is the visible summary text."
+    },
+    "2.5.4": {
+      "level": "Not Applicable",
+      "remarks": "No motion-operated functions."
+    },
+    "2.5.7": { "level": "Not Applicable", "remarks": "No dragging." },
+    "2.5.8": {
+      "level": "Supports",
+      "remarks": "The summary is at least 24px tall and spans the component's width."
+    },
+    "3.1.1": {
+      "level": "Not Applicable",
+      "remarks": "Page-level criterion; the host page sets lang."
+    },
+    "3.1.2": {
+      "level": "Not Applicable",
+      "remarks": "The component adds no text of its own."
+    },
+    "3.2.1": {
+      "level": "Supports",
+      "remarks": "Focus does not change context."
+    },
+    "3.2.2": {
+      "level": "Not Applicable",
+      "remarks": "The component has no form inputs."
+    },
+    "3.2.3": { "level": "Not Applicable", "remarks": "Site-level criterion." },
+    "3.2.4": {
+      "level": "Supports",
+      "remarks": "Every instance looks and works the same."
+    },
+    "3.2.6": { "level": "Not Applicable", "remarks": "Site-level criterion." },
+    "3.3.1": { "level": "Not Applicable", "remarks": "No user input." },
+    "3.3.2": { "level": "Not Applicable", "remarks": "No user input." },
+    "3.3.3": { "level": "Not Applicable", "remarks": "No user input." },
+    "3.3.4": { "level": "Not Applicable", "remarks": "No user input." },
+    "3.3.7": { "level": "Not Applicable", "remarks": "No user input." },
+    "3.3.8": { "level": "Not Applicable", "remarks": "No authentication." },
+    "4.1.2": {
+      "level": "Supports",
+      "remarks": "Native summary exposes its role, name and expanded state."
+    },
+    "4.1.3": { "level": "Not Applicable", "remarks": "No status messages." }
+  }
+}
