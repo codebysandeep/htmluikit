@@ -1,0 +1,12 @@
+/* Test page only. Opts in to dark mode so light-dark() follows the emulated scheme. */
+:root {
+  color-scheme: light dark;
+  background: var(--huk-color-surface);
+  color: var(--huk-color-text);
+  font-family: system-ui, sans-serif;
+}
+
+main {
+  max-inline-size: 40rem;
+  padding: var(--huk-space-lg);
+}
