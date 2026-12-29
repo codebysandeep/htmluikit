@@ -19,9 +19,21 @@ pnpm exec playwright install chromium firefox webkit
 | `pnpm format`        | Fix formatting                                                |
 | `pnpm build`         | Build every package (tokens into `packages/tokens/dist/`)     |
 | `pnpm test`          | Build, then unit tests (Node) and browser tests (Playwright)  |
-| `pnpm test:unit`     | Unit tests only: tokens, contrast, data                       |
+| `pnpm test:unit`     | Unit tests only: tokens, contrast, data, ACR                  |
 | `pnpm data:baseline` | Regenerate `data/baseline.json` after a `web-features` update |
 | `pnpm changeset`     | Describe your change for the changelog                        |
+
+## Tests
+
+| Folder          | Check                                                                                                           |
+| --------------- | --------------------------------------------------------------------------------------------------------------- |
+| `tests/unit/`   | Tokens, contrast, data, ACR (Node, `*.test.js`)                                                                 |
+| `tests/e2e/`    | Behavior and keyboard (Playwright, `*.spec.js`)                                                                 |
+| `tests/a11y/`   | axe in every brand and color scheme                                                                             |
+| `tests/csp/`    | Strict Content-Security-Policy                                                                                  |
+| `tests/visual/` | Screenshots, Chromium on Linux only. New or changed screenshots come from the CI artifact `visual-screenshots`. |
+
+Browser tests load components through `scripts/serve.mjs`, which sends the strict CSP header on every page.
 
 ## Pull requests
 
