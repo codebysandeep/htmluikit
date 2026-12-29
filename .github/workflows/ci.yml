@@ -55,3 +55,12 @@ jobs:
       - if: steps.playwright-cache.outputs.cache-hit == 'true'
         run: pnpm exec playwright install-deps chromium firefox webkit
       - run: pnpm test
+      - name: Upload screenshots for review
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: visual-screenshots
+          path: |
+            tests/visual/__screenshots__/
+            test-results/
+          retention-days: 7
